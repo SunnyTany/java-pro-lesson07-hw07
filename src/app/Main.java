@@ -6,10 +6,13 @@ public class Main {
         DataProvider dataProvider = new DataProvider();
         Corrector corrector = new Corrector();
 
-        getOutput(corrector.handleData(dataProvider.getData()));
+        String[] data = dataProvider.getData();
+        String correctedData = corrector.handleData(data);
+
+        printResult(correctedData);
     }
 
-    private static void getOutput(String output) {
-        System.out.print(output);
+    private static void printResult(String output) {
+        System.out.println(output);
     }
 }
