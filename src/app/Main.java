@@ -3,12 +3,13 @@ package app;
 public class Main {
 
     public static void main(String[] args) {
-        getOutput(Corrector().handleData(
-                new DataProvider())
-        );
+        DataProvider dataProvider = new DataProvider();
+        Corrector corrector = new Corrector();
+
+        getOutput(corrector.handleData(dataProvider.getData()));
     }
 
     private static void getOutput(String output) {
-        System.out.println(output);
+        System.out.print(output);
     }
 }

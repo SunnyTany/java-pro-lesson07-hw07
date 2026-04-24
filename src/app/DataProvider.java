@@ -1,4 +1,3 @@
-Copy code
 package app;
 
 public class DataProvider {
